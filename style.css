@@ -1,0 +1,75 @@
+body {
+    background-color: rgb(241, 240, 240);
+    height: 100vh;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.contenedorTarjeta {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    border-radius: 10px;
+    border: solid rgb(180, 180, 180);
+    box-shadow: 0 0 15px rgba(83, 83, 83, 0.5);
+    padding-top: 50px;
+    padding-left: 5px;
+    padding-right: 5px;
+    text-align: center;
+    height: 500px;
+    width: 250px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.tarjeta:hover {
+    background-color: rgb(231, 206, 255);
+    transform: scale(1.05);
+}
+
+.boton {
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.boton:hover {
+    background-color: rgb(248, 139, 106);
+    transform: scale(1.5);
+}
+
+.imagenes {
+    height: 200px;
+    width: 200px;
+    border-radius: 5px;
+    transition: transform 0.7s ease;
+}
+
+.tarjeta:hover .imagenes {
+    transform: scale(1.20);
+}
+
+@media (min-width: 1025px) {
+    .tarjeta {
+        background-color: rgb(192, 192, 248);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .tarjeta {
+        background-color: rgb(212, 248, 218);
+    }
+}
+
+@media (max-width: 767px) {
+    .tarjeta {
+        background-color: rgb(255, 255, 180);
+    }
+}
